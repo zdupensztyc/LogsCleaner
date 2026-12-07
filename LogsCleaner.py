@@ -5,6 +5,7 @@ import shutil
 import threading
 import subprocess
 from pathlib import Path
+# Author: Ździsław Dupensztyc
 
 BG = "#0f172a"
 CARD = "#1e293b"
@@ -314,7 +315,7 @@ class CleanerApp(tk.Tk):
         self.log_line("=" * 56)
 
         messagebox.showinfo("Finished", summary)
-
+# Author: Ździsław Dupensztyc
 
 if __name__ == "__main__":
     CleanerApp().mainloop()
